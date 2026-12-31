@@ -4,9 +4,9 @@ An agent skill that makes 60 to 120 second vertical animated explainers ("how it
 
 Built by Zander York for his own channel (everyday technology, AI and deploying AI, forward deployed engineering). It is open so you can fork it and make it yours.
 
-| Tap to pay | How a text message travels |
-|---|---|
-| ![Tap to pay cover](renders/tap-to-pay-cover.png) | ![Text message cover](renders/text-message-cover.png) |
+| Forward deployed engineer | Tap to pay | How a text message travels |
+|---|---|---|
+| ![FDE cover](renders/fde-archetype-cover.png) | ![Tap to pay cover](renders/tap-to-pay-cover.png) | ![Text message cover](renders/text-message-cover.png) |
 
 ## How it works
 
@@ -41,6 +41,7 @@ Long reels are built by several agents in parallel from one shared brief (`refer
 |---|---|
 | `text-message` | What happens when you send a text: Wi-Fi, fibre, undersea cables. 88 s, 2D scenes and a 3D globe. |
 | `tap-to-pay` | What happens when you tap your phone to pay. 78 s, ten photoreal Blender shots. |
+| `fde-archetype` | The forward deployed engineer as an archetype, not a title. 87 s, twelve Blender shots in one miniature game-board world. |
 | `agent-never-runs` | "Your AI agent has never run a single command." Draft. |
 | `sample` | 10 s test of the shared parts. |
 

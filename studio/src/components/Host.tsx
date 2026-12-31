@@ -483,12 +483,14 @@ const Hand: React.FC<{ kind: HandKind; prop?: PropKind; t: number }> = ({ kind, 
         </g>
       );
     case 'point':
+      // Index finger: it rises from the thumb-side edge of the fist, the other three fingers are curled beside it,
+      // and the thumb folds across them. With the finger in the middle of the fist it read as a rude gesture.
       return (
         <g>
-          <rect x={-14} y={-56} width={11} height={34} rx={5.5} {...skin} />
-          {thumbSide}
+          <rect x={-17} y={-60} width={11.5} height={40} rx={5.75} {...skin} />
           {fist}
-          <path d="M-1 -29 V-22 M7.5 -28.5 V-22" fill="none" stroke={K.line} strokeWidth={2.4} strokeLinecap="round" opacity={0.6} />
+          <path d="M-4.5 -29.5 V-19 M3.5 -29.5 V-19 M10.5 -28.5 V-19" fill="none" stroke={K.line} strokeWidth={2.4} strokeLinecap="round" opacity={0.6} />
+          <rect x={-13} y={-17} width={25} height={10.5} rx={5.25} transform="rotate(-8 0 -12)" {...skin} />
         </g>
       );
     case 'thumb':

@@ -1,0 +1,1466 @@
+[
+ {
+  "w": "The",
+  "line": 1,
+  "t": 0,
+  "end": 0.16
+ },
+ {
+  "w": "most",
+  "line": 1,
+  "t": 0.32,
+  "end": 0.48
+ },
+ {
+  "w": "wanted",
+  "line": 1,
+  "key": true,
+  "t": 0.56,
+  "end": 0.8
+ },
+ {
+  "w": "engineer",
+  "line": 1,
+  "brk": true,
+  "t": 0.88,
+  "end": 1.28
+ },
+ {
+  "w": "in",
+  "line": 1,
+  "t": 1.36,
+  "end": 1.44
+ },
+ {
+  "w": "tech",
+  "line": 1,
+  "brk": true,
+  "t": 1.52,
+  "end": 1.84
+ },
+ {
+  "w": "isn't",
+  "line": 1,
+  "t": 2.08,
+  "end": 2.4
+ },
+ {
+  "w": "the",
+  "line": 1,
+  "t": 2.48,
+  "end": 2.56
+ },
+ {
+  "w": "best",
+  "line": 1,
+  "t": 2.68,
+  "end": 2.8
+ },
+ {
+  "w": "coder.",
+  "line": 1,
+  "key": true,
+  "brk": true,
+  "t": 2.88,
+  "end": 3.84
+ },
+ {
+  "w": "Postings",
+  "line": 2,
+  "t": 4,
+  "end": 4.32
+ },
+ {
+  "w": "for",
+  "line": 2,
+  "t": 4.4,
+  "end": 4.48
+ },
+ {
+  "w": "this",
+  "line": 2,
+  "t": 4.56,
+  "end": 4.64
+ },
+ {
+  "w": "job",
+  "line": 2,
+  "brk": true,
+  "t": 4.72,
+  "end": 4.96
+ },
+ {
+  "w": "jumped",
+  "line": 2,
+  "t": 5.04,
+  "end": 5.28
+ },
+ {
+  "w": "over",
+  "line": 2,
+  "brk": true,
+  "t": 5.44,
+  "end": 5.6
+ },
+ {
+  "w": "eight",
+  "line": 2,
+  "key": true,
+  "t": 5.68,
+  "end": 5.84
+ },
+ {
+  "w": "hundred",
+  "line": 2,
+  "t": 6,
+  "end": 6.24
+ },
+ {
+  "w": "percent",
+  "line": 2,
+  "brk": true,
+  "t": 6.4,
+  "end": 6.88
+ },
+ {
+  "w": "in",
+  "line": 2,
+  "t": 6.96,
+  "end": 7.12
+ },
+ {
+  "w": "nine",
+  "line": 2,
+  "t": 7.24,
+  "end": 7.36
+ },
+ {
+  "w": "months.",
+  "line": 2,
+  "brk": true,
+  "t": 7.44,
+  "end": 8.24
+ },
+ {
+  "w": "Here's",
+  "line": 3,
+  "t": 8.32,
+  "end": 8.48
+ },
+ {
+  "w": "why.",
+  "line": 3,
+  "key": true,
+  "brk": true,
+  "t": 8.56,
+  "end": 9.36
+ },
+ {
+  "w": "And",
+  "line": 3,
+  "t": 9.52,
+  "end": 9.68
+ },
+ {
+  "w": "how",
+  "line": 3,
+  "t": 9.92,
+  "end": 10
+ },
+ {
+  "w": "to",
+  "line": 3,
+  "t": 10.08,
+  "end": 10.12
+ },
+ {
+  "w": "become",
+  "line": 3,
+  "key": true,
+  "t": 10.16,
+  "end": 10.48
+ },
+ {
+  "w": "one.",
+  "line": 3,
+  "brk": true,
+  "t": 10.56,
+  "end": 11.16
+ },
+ {
+  "w": "For",
+  "line": 4,
+  "t": 11.6,
+  "end": 11.68
+ },
+ {
+  "w": "decades,",
+  "line": 4,
+  "brk": true,
+  "t": 11.92,
+  "end": 12.64
+ },
+ {
+  "w": "companies",
+  "line": 4,
+  "t": 12.88,
+  "end": 13
+ },
+ {
+  "w": "had",
+  "line": 4,
+  "brk": true,
+  "t": 13.12,
+  "end": 13.2
+ },
+ {
+  "w": "two",
+  "line": 4,
+  "key": true,
+  "t": 13.28,
+  "end": 13.44
+ },
+ {
+  "w": "kinds",
+  "line": 4,
+  "t": 13.52,
+  "end": 13.68
+ },
+ {
+  "w": "of",
+  "line": 4,
+  "t": 13.76,
+  "end": 13.92
+ },
+ {
+  "w": "people.",
+  "line": 4,
+  "brk": true,
+  "t": 14.08,
+  "end": 14.76
+ },
+ {
+  "w": "Engineers,",
+  "line": 5,
+  "key": true,
+  "brk": true,
+  "t": 14.96,
+  "end": 15.48
+ },
+ {
+  "w": "who",
+  "line": 5,
+  "t": 15.52,
+  "end": 15.6
+ },
+ {
+  "w": "could",
+  "line": 5,
+  "t": 15.68,
+  "end": 15.76
+ },
+ {
+  "w": "build",
+  "line": 5,
+  "t": 15.92,
+  "end": 16.08
+ },
+ {
+  "w": "anything.",
+  "line": 5,
+  "key": true,
+  "brk": true,
+  "t": 16.64,
+  "end": 16.96
+ },
+ {
+  "w": "Except",
+  "line": 5,
+  "t": 17.44,
+  "end": 17.52
+ },
+ {
+  "w": "what",
+  "line": 5,
+  "t": 17.6,
+  "end": 17.68
+ },
+ {
+  "w": "the",
+  "line": 5,
+  "t": 17.72,
+  "end": 17.76
+ },
+ {
+  "w": "business",
+  "line": 5,
+  "brk": true,
+  "t": 18.16,
+  "end": 18.32
+ },
+ {
+  "w": "actually",
+  "line": 5,
+  "t": 18.72,
+  "end": 18.8
+ },
+ {
+  "w": "needed.",
+  "line": 5,
+  "key": true,
+  "brk": true,
+  "t": 19.12,
+  "end": 19.6
+ },
+ {
+  "w": "And",
+  "line": 6,
+  "t": 19.68,
+  "end": 19.76
+ },
+ {
+  "w": "consultants,",
+  "line": 6,
+  "key": true,
+  "brk": true,
+  "t": 20.16,
+  "end": 20.72
+ },
+ {
+  "w": "who",
+  "line": 6,
+  "t": 20.8,
+  "end": 20.853
+ },
+ {
+  "w": "knew",
+  "line": 6,
+  "t": 20.907,
+  "end": 21.12
+ },
+ {
+  "w": "exactly",
+  "line": 6,
+  "brk": true,
+  "t": 21.36,
+  "end": 21.76
+ },
+ {
+  "w": "what",
+  "line": 6,
+  "t": 21.84,
+  "end": 21.92
+ },
+ {
+  "w": "the",
+  "line": 6,
+  "t": 22,
+  "end": 22.16
+ },
+ {
+  "w": "business",
+  "line": 6,
+  "t": 22.32,
+  "end": 22.4
+ },
+ {
+  "w": "needed.",
+  "line": 6,
+  "brk": true,
+  "t": 22.72,
+  "end": 23.16
+ },
+ {
+  "w": "And",
+  "line": 6,
+  "t": 23.28,
+  "end": 23.36
+ },
+ {
+  "w": "delivered",
+  "line": 6,
+  "brk": true,
+  "t": 23.52,
+  "end": 23.72
+ },
+ {
+  "w": "a",
+  "line": 6,
+  "t": 23.76,
+  "end": 23.84
+ },
+ {
+  "w": "slide",
+  "line": 6,
+  "key": true,
+  "t": 24.08,
+  "end": 24.16
+ },
+ {
+  "w": "deck.",
+  "line": 6,
+  "brk": true,
+  "t": 24.4,
+  "end": 24.88
+ },
+ {
+  "w": "Between",
+  "line": 7,
+  "t": 25.2,
+  "end": 25.28
+ },
+ {
+  "w": "them",
+  "line": 7,
+  "brk": true,
+  "t": 25.68,
+  "end": 25.76
+ },
+ {
+  "w": "was",
+  "line": 7,
+  "t": 25.84,
+  "end": 25.88
+ },
+ {
+  "w": "a",
+  "line": 7,
+  "t": 25.92,
+  "end": 26
+ },
+ {
+  "w": "gap.",
+  "line": 7,
+  "key": true,
+  "brk": true,
+  "t": 26.32,
+  "end": 26.88
+ },
+ {
+  "w": "That's",
+  "line": 7,
+  "t": 27.04,
+  "end": 27.2
+ },
+ {
+  "w": "where",
+  "line": 7,
+  "t": 27.28,
+  "end": 27.36
+ },
+ {
+  "w": "projects",
+  "line": 7,
+  "brk": true,
+  "t": 27.84,
+  "end": 27.92
+ },
+ {
+  "w": "went",
+  "line": 7,
+  "t": 28.08,
+  "end": 28.16
+ },
+ {
+  "w": "to",
+  "line": 7,
+  "t": 28.24,
+  "end": 28.32
+ },
+ {
+  "w": "die.",
+  "line": 7,
+  "key": true,
+  "brk": true,
+  "t": 28.64,
+  "end": 29.36
+ },
+ {
+  "w": "Then",
+  "line": 8,
+  "t": 29.68,
+  "end": 30
+ },
+ {
+  "w": "one",
+  "line": 8,
+  "t": 30.16,
+  "end": 30.24
+ },
+ {
+  "w": "company",
+  "line": 8,
+  "brk": true,
+  "t": 30.64,
+  "end": 30.68
+ },
+ {
+  "w": "tried",
+  "line": 8,
+  "t": 30.72,
+  "end": 30.96
+ },
+ {
+  "w": "something",
+  "line": 8,
+  "t": 31.2,
+  "end": 31.28
+ },
+ {
+  "w": "strange.",
+  "line": 8,
+  "key": true,
+  "brk": true,
+  "t": 31.44,
+  "end": 32.32
+ },
+ {
+  "w": "It",
+  "line": 8,
+  "t": 32.4,
+  "end": 32.48
+ },
+ {
+  "w": "sent",
+  "line": 8,
+  "t": 32.64,
+  "end": 32.72
+ },
+ {
+  "w": "its",
+  "line": 8,
+  "t": 32.88,
+  "end": 33.04
+ },
+ {
+  "w": "engineers",
+  "line": 8,
+  "brk": true,
+  "t": 33.2,
+  "end": 33.52
+ },
+ {
+  "w": "to",
+  "line": 8,
+  "t": 33.6,
+  "end": 33.68
+ },
+ {
+  "w": "sit",
+  "line": 8,
+  "t": 33.84,
+  "end": 34
+ },
+ {
+  "w": "inside",
+  "line": 8,
+  "key": true,
+  "brk": true,
+  "t": 34.48,
+  "end": 34.52
+ },
+ {
+  "w": "the",
+  "line": 8,
+  "t": 34.56,
+  "end": 34.64
+ },
+ {
+  "w": "customer's",
+  "line": 8,
+  "t": 34.96,
+  "end": 35.28
+ },
+ {
+  "w": "building.",
+  "line": 8,
+  "brk": true,
+  "t": 35.44,
+  "end": 36
+ },
+ {
+  "w": "It",
+  "line": 9,
+  "t": 36.08,
+  "end": 36.16
+ },
+ {
+  "w": "called",
+  "line": 9,
+  "t": 36.32,
+  "end": 36.4
+ },
+ {
+  "w": "them",
+  "line": 9,
+  "brk": true,
+  "t": 36.48,
+  "end": 36.8
+ },
+ {
+  "w": "forward",
+  "line": 9,
+  "key": true,
+  "t": 37.12,
+  "end": 37.2
+ },
+ {
+  "w": "deployed",
+  "line": 9,
+  "brk": true,
+  "t": 37.6,
+  "end": 37.76
+ },
+ {
+  "w": "engineers.",
+  "line": 9,
+  "brk": true,
+  "t": 38,
+  "end": 38.8
+ },
+ {
+  "w": "One",
+  "line": 10,
+  "t": 38.96,
+  "end": 39.04
+ },
+ {
+  "w": "person",
+  "line": 10,
+  "brk": true,
+  "t": 39.36,
+  "end": 39.44
+ },
+ {
+  "w": "who",
+  "line": 10,
+  "t": 39.6,
+  "end": 39.64
+ },
+ {
+  "w": "hears",
+  "line": 10,
+  "key": true,
+  "t": 39.68,
+  "end": 39.92
+ },
+ {
+  "w": "the",
+  "line": 10,
+  "t": 39.96,
+  "end": 40
+ },
+ {
+  "w": "problem,",
+  "line": 10,
+  "brk": true,
+  "t": 40.4,
+  "end": 40.84
+ },
+ {
+  "w": "designs",
+  "line": 10,
+  "key": true,
+  "t": 41.04,
+  "end": 41.2
+ },
+ {
+  "w": "the",
+  "line": 10,
+  "t": 41.24,
+  "end": 41.28
+ },
+ {
+  "w": "system,",
+  "line": 10,
+  "brk": true,
+  "t": 41.68,
+  "end": 41.96
+ },
+ {
+  "w": "and",
+  "line": 10,
+  "t": 42,
+  "end": 42.08
+ },
+ {
+  "w": "ships",
+  "line": 10,
+  "key": true,
+  "t": 42.32,
+  "end": 42.4
+ },
+ {
+  "w": "it.",
+  "line": 10,
+  "brk": true,
+  "t": 42.48,
+  "end": 43.2
+ },
+ {
+  "w": "Now",
+  "line": 11,
+  "t": 43.36,
+  "end": 43.52
+ },
+ {
+  "w": "A.I.",
+  "line": 11,
+  "t": 43.6,
+  "end": 43.84
+ },
+ {
+  "w": "companies",
+  "line": 11,
+  "brk": true,
+  "t": 44.32,
+  "end": 44.4
+ },
+ {
+  "w": "send",
+  "line": 11,
+  "t": 44.48,
+  "end": 44.56
+ },
+ {
+  "w": "them",
+  "line": 11,
+  "t": 44.64,
+  "end": 44.72
+ },
+ {
+  "w": "out",
+  "line": 11,
+  "brk": true,
+  "t": 44.8,
+  "end": 44.84
+ },
+ {
+  "w": "in",
+  "line": 11,
+  "t": 44.88,
+  "end": 44.96
+ },
+ {
+  "w": "pods.",
+  "line": 11,
+  "key": true,
+  "brk": true,
+  "t": 45.12,
+  "end": 45.76
+ },
+ {
+  "w": "Because",
+  "line": 11,
+  "t": 45.92,
+  "end": 46
+ },
+ {
+  "w": "a",
+  "line": 11,
+  "t": 46.04,
+  "end": 46.08
+ },
+ {
+  "w": "model",
+  "line": 11,
+  "brk": true,
+  "t": 46.4,
+  "end": 46.48
+ },
+ {
+  "w": "is",
+  "line": 11,
+  "t": 46.56,
+  "end": 46.64
+ },
+ {
+  "w": "worth",
+  "line": 11,
+  "t": 46.88,
+  "end": 47.04
+ },
+ {
+  "w": "nothing",
+  "line": 11,
+  "key": true,
+  "brk": true,
+  "t": 47.44,
+  "end": 47.52
+ },
+ {
+  "w": "until",
+  "line": 11,
+  "t": 47.76,
+  "end": 47.84
+ },
+ {
+  "w": "someone",
+  "line": 11,
+  "t": 48.08,
+  "end": 48.16
+ },
+ {
+  "w": "deploys",
+  "line": 11,
+  "key": true,
+  "t": 48.24,
+  "end": 48.56
+ },
+ {
+  "w": "it.",
+  "line": 11,
+  "brk": true,
+  "t": 48.64,
+  "end": 49.2
+ },
+ {
+  "w": "Big",
+  "line": 12,
+  "t": 49.36,
+  "end": 49.44
+ },
+ {
+  "w": "companies",
+  "line": 12,
+  "brk": true,
+  "t": 49.84,
+  "end": 49.92
+ },
+ {
+  "w": "grow",
+  "line": 12,
+  "t": 50,
+  "end": 50.08
+ },
+ {
+  "w": "their",
+  "line": 12,
+  "t": 50.24,
+  "end": 50.36
+ },
+ {
+  "w": "own.",
+  "line": 12,
+  "key": true,
+  "brk": true,
+  "t": 50.48,
+  "end": 50.96
+ },
+ {
+  "w": "Engineers",
+  "line": 12,
+  "t": 51.28,
+  "end": 51.56
+ },
+ {
+  "w": "who",
+  "line": 12,
+  "t": 51.6,
+  "end": 51.68
+ },
+ {
+  "w": "move",
+  "line": 12,
+  "brk": true,
+  "t": 51.84,
+  "end": 51.92
+ },
+ {
+  "w": "from",
+  "line": 12,
+  "t": 52,
+  "end": 52.16
+ },
+ {
+  "w": "team",
+  "line": 12,
+  "t": 52.32,
+  "end": 52.4
+ },
+ {
+  "w": "to",
+  "line": 12,
+  "t": 52.56,
+  "end": 52.72
+ },
+ {
+  "w": "team,",
+  "line": 12,
+  "brk": true,
+  "t": 52.88,
+  "end": 53.2
+ },
+ {
+  "w": "turning",
+  "line": 12,
+  "t": 53.28,
+  "end": 53.44
+ },
+ {
+  "w": "what",
+  "line": 12,
+  "t": 53.52,
+  "end": 53.6
+ },
+ {
+  "w": "people",
+  "line": 12,
+  "t": 53.84,
+  "end": 54
+ },
+ {
+  "w": "need",
+  "line": 12,
+  "key": true,
+  "brk": true,
+  "t": 54.24,
+  "end": 54.4
+ },
+ {
+  "w": "into",
+  "line": 12,
+  "t": 54.64,
+  "end": 54.72
+ },
+ {
+  "w": "what",
+  "line": 12,
+  "t": 54.8,
+  "end": 54.88
+ },
+ {
+  "w": "gets",
+  "line": 12,
+  "t": 55.12,
+  "end": 55.2
+ },
+ {
+  "w": "built.",
+  "line": 12,
+  "key": true,
+  "brk": true,
+  "t": 55.44,
+  "end": 55.92
+ },
+ {
+  "w": "And",
+  "line": 13,
+  "t": 56,
+  "end": 56.04
+ },
+ {
+  "w": "they",
+  "line": 13,
+  "t": 56.08,
+  "end": 56.16
+ },
+ {
+  "w": "don't",
+  "line": 13,
+  "t": 56.24,
+  "end": 56.48
+ },
+ {
+  "w": "type",
+  "line": 13,
+  "brk": true,
+  "t": 56.64,
+  "end": 56.76
+ },
+ {
+  "w": "every",
+  "line": 13,
+  "t": 56.88,
+  "end": 56.96
+ },
+ {
+  "w": "line.",
+  "line": 13,
+  "brk": true,
+  "t": 57.28,
+  "end": 57.6
+ },
+ {
+  "w": "They",
+  "line": 13,
+  "t": 57.68,
+  "end": 57.76
+ },
+ {
+  "w": "direct",
+  "line": 13,
+  "brk": true,
+  "t": 58.16,
+  "end": 58.24
+ },
+ {
+  "w": "coding",
+  "line": 13,
+  "t": 58.56,
+  "end": 58.64
+ },
+ {
+  "w": "agents.",
+  "line": 13,
+  "key": true,
+  "brk": true,
+  "t": 59.04,
+  "end": 59.52
+ },
+ {
+  "w": "That's",
+  "line": 13,
+  "t": 59.68,
+  "end": 59.8
+ },
+ {
+  "w": "the",
+  "line": 13,
+  "t": 59.84,
+  "end": 59.92
+ },
+ {
+  "w": "expectation",
+  "line": 13,
+  "key": true,
+  "t": 60.24,
+  "end": 60.64
+ },
+ {
+  "w": "now.",
+  "line": 13,
+  "brk": true,
+  "t": 60.8,
+  "end": 61.36
+ },
+ {
+  "w": "But",
+  "line": 14,
+  "t": 61.44,
+  "end": 61.52
+ },
+ {
+  "w": "here's",
+  "line": 14,
+  "brk": true,
+  "t": 61.68,
+  "end": 61.84
+ },
+ {
+  "w": "what",
+  "line": 14,
+  "t": 61.92,
+  "end": 62
+ },
+ {
+  "w": "matters",
+  "line": 14,
+  "brk": true,
+  "t": 62.16,
+  "end": 62.4
+ },
+ {
+  "w": "for",
+  "line": 14,
+  "t": 62.48,
+  "end": 62.64
+ },
+ {
+  "w": "you.",
+  "line": 14,
+  "key": true,
+  "brk": true,
+  "t": 62.8,
+  "end": 63.44
+ },
+ {
+  "w": "Forward",
+  "line": 15,
+  "t": 63.68,
+  "end": 63.76
+ },
+ {
+  "w": "deployed",
+  "line": 15,
+  "t": 64.08,
+  "end": 64.32
+ },
+ {
+  "w": "engineer",
+  "line": 15,
+  "brk": true,
+  "t": 64.48,
+  "end": 64.88
+ },
+ {
+  "w": "is",
+  "line": 15,
+  "t": 64.96,
+  "end": 65
+ },
+ {
+  "w": "a",
+  "line": 15,
+  "t": 65.04,
+  "end": 65.12
+ },
+ {
+  "w": "title.",
+  "line": 15,
+  "key": true,
+  "brk": true,
+  "t": 65.52,
+  "end": 66
+ },
+ {
+  "w": "Really,",
+  "line": 15,
+  "brk": true,
+  "t": 66.32,
+  "end": 66.6
+ },
+ {
+  "w": "it's",
+  "line": 15,
+  "t": 66.64,
+  "end": 66.76
+ },
+ {
+  "w": "an",
+  "line": 15,
+  "t": 66.8,
+  "end": 66.88
+ },
+ {
+  "w": "archetype.",
+  "line": 15,
+  "key": true,
+  "brk": true,
+  "t": 67.04,
+  "end": 68
+ },
+ {
+  "w": "Four",
+  "line": 16,
+  "key": true,
+  "t": 68.16,
+  "end": 68.24
+ },
+ {
+  "w": "skills.",
+  "line": 16,
+  "brk": true,
+  "t": 68.72,
+  "end": 69.28
+ },
+ {
+  "w": "Know",
+  "line": 16,
+  "t": 69.36,
+  "end": 69.44
+ },
+ {
+  "w": "the",
+  "line": 16,
+  "t": 69.52,
+  "end": 69.6
+ },
+ {
+  "w": "business.",
+  "line": 16,
+  "key": true,
+  "brk": true,
+  "t": 70.08,
+  "end": 70.4
+ },
+ {
+  "w": "Explain",
+  "line": 16,
+  "key": true,
+  "t": 70.64,
+  "end": 70.88
+ },
+ {
+  "w": "it",
+  "line": 16,
+  "t": 70.96,
+  "end": 71.04
+ },
+ {
+  "w": "simply.",
+  "line": 16,
+  "brk": true,
+  "t": 71.2,
+  "end": 71.84
+ },
+ {
+  "w": "Design",
+  "line": 16,
+  "key": true,
+  "t": 72.16,
+  "end": 72.24
+ },
+ {
+  "w": "the",
+  "line": 16,
+  "t": 72.28,
+  "end": 72.32
+ },
+ {
+  "w": "system.",
+  "line": 16,
+  "brk": true,
+  "t": 72.8,
+  "end": 73.28
+ },
+ {
+  "w": "Build",
+  "line": 16,
+  "key": true,
+  "t": 73.44,
+  "end": 73.52
+ },
+ {
+  "w": "it.",
+  "line": 16,
+  "brk": true,
+  "t": 73.68,
+  "end": 74.24
+ },
+ {
+  "w": "Most",
+  "line": 17,
+  "t": 74.4,
+  "end": 74.48
+ },
+ {
+  "w": "engineers",
+  "line": 17,
+  "brk": true,
+  "t": 74.72,
+  "end": 75.04
+ },
+ {
+  "w": "have",
+  "line": 17,
+  "t": 75.2,
+  "end": 75.28
+ },
+ {
+  "w": "one.",
+  "line": 17,
+  "key": true,
+  "brk": true,
+  "t": 75.52,
+  "end": 76.08
+ },
+ {
+  "w": "Have",
+  "line": 17,
+  "t": 76.16,
+  "end": 76.24
+ },
+ {
+  "w": "all",
+  "line": 17,
+  "t": 76.32,
+  "end": 76.48
+ },
+ {
+  "w": "four,",
+  "line": 17,
+  "key": true,
+  "brk": true,
+  "t": 76.8,
+  "end": 77.04
+ },
+ {
+  "w": "and",
+  "line": 17,
+  "t": 77.12,
+  "end": 77.16
+ },
+ {
+  "w": "you're",
+  "line": 17,
+  "t": 77.2,
+  "end": 77.36
+ },
+ {
+  "w": "the",
+  "line": 17,
+  "t": 77.44,
+  "end": 77.52
+ },
+ {
+  "w": "hardest",
+  "line": 17,
+  "t": 77.6,
+  "end": 78
+ },
+ {
+  "w": "person",
+  "line": 17,
+  "brk": true,
+  "t": 78.16,
+  "end": 78.24
+ },
+ {
+  "w": "in",
+  "line": 17,
+  "t": 78.28,
+  "end": 78.32
+ },
+ {
+  "w": "the",
+  "line": 17,
+  "t": 78.36,
+  "end": 78.4
+ },
+ {
+  "w": "room",
+  "line": 17,
+  "brk": true,
+  "t": 78.56,
+  "end": 78.64
+ },
+ {
+  "w": "to",
+  "line": 17,
+  "t": 78.72,
+  "end": 78.8
+ },
+ {
+  "w": "replace.",
+  "line": 17,
+  "key": true,
+  "brk": true,
+  "t": 79.28,
+  "end": 79.84
+ },
+ {
+  "w": "You",
+  "line": 18,
+  "t": 79.92,
+  "end": 79.96
+ },
+ {
+  "w": "don't",
+  "line": 18,
+  "t": 80,
+  "end": 80.16
+ },
+ {
+  "w": "need",
+  "line": 18,
+  "brk": true,
+  "t": 80.32,
+  "end": 80.36
+ },
+ {
+  "w": "the",
+  "line": 18,
+  "t": 80.4,
+  "end": 80.48
+ },
+ {
+  "w": "title.",
+  "line": 18,
+  "key": true,
+  "brk": true,
+  "t": 80.8,
+  "end": 81.28
+ },
+ {
+  "w": "Start",
+  "line": 18,
+  "t": 81.52,
+  "end": 81.68
+ },
+ {
+  "w": "acting",
+  "line": 18,
+  "key": true,
+  "brk": true,
+  "t": 81.92,
+  "end": 82
+ },
+ {
+  "w": "like",
+  "line": 18,
+  "t": 82.16,
+  "end": 82.24
+ },
+ {
+  "w": "one.",
+  "line": 18,
+  "brk": true,
+  "t": 82.4,
+  "end": 83.04
+ },
+ {
+  "w": "Send",
+  "line": 19,
+  "t": 83.2,
+  "end": 83.28
+ },
+ {
+  "w": "this",
+  "line": 19,
+  "brk": true,
+  "t": 83.36,
+  "end": 83.44
+ },
+ {
+  "w": "to",
+  "line": 19,
+  "t": 83.52,
+  "end": 83.56
+ },
+ {
+  "w": "an",
+  "line": 19,
+  "t": 83.6,
+  "end": 83.68
+ },
+ {
+  "w": "engineer",
+  "line": 19,
+  "key": true,
+  "brk": true,
+  "t": 83.92,
+  "end": 84.16
+ },
+ {
+  "w": "who",
+  "line": 19,
+  "t": 84.24,
+  "end": 84.32
+ },
+ {
+  "w": "needs",
+  "line": 19,
+  "t": 84.48,
+  "end": 84.56
+ },
+ {
+  "w": "to",
+  "line": 19,
+  "t": 84.6,
+  "end": 84.64
+ },
+ {
+  "w": "hear",
+  "line": 19,
+  "t": 84.8,
+  "end": 84.88
+ },
+ {
+  "w": "it.",
+  "line": 19,
+  "brk": true,
+  "t": 84.96,
+  "end": 85.28
+ }
+]
