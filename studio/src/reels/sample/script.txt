@@ -1,0 +1,4 @@
+Your AI agent / has never *run* / a single *command.*
+So who *did?*
+The *model* / only writes / a *request.*
+Your *harness* / runs it, / and pastes / the *result* back.

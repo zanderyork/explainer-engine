@@ -1,0 +1,1509 @@
+[
+ {
+  "w": "You",
+  "line": 1,
+  "t": 0,
+  "end": 0.133
+ },
+ {
+  "w": "just",
+  "line": 1,
+  "t": 0.16,
+  "end": 0.42
+ },
+ {
+  "w": "tapped",
+  "line": 1,
+  "brk": true,
+  "t": 0.48,
+  "end": 0.832
+ },
+ {
+  "w": "to",
+  "line": 1,
+  "t": 0.88,
+  "end": 0.94
+ },
+ {
+  "w": "pay.",
+  "line": 1,
+  "key": true,
+  "brk": true,
+  "t": 0.96,
+  "end": 1.36
+ },
+ {
+  "w": "Your",
+  "line": 2,
+  "t": 1.76,
+  "end": 1.9
+ },
+ {
+  "w": "card",
+  "line": 2,
+  "t": 1.92,
+  "end": 2.16
+ },
+ {
+  "w": "number",
+  "line": 2,
+  "key": true,
+  "brk": true,
+  "t": 2.24,
+  "end": 2.48
+ },
+ {
+  "w": "never",
+  "line": 2,
+  "t": 2.64,
+  "end": 2.8
+ },
+ {
+  "w": "left",
+  "line": 2,
+  "brk": true,
+  "t": 2.88,
+  "end": 3.12
+ },
+ {
+  "w": "your",
+  "line": 2,
+  "t": 3.2,
+  "end": 3.28
+ },
+ {
+  "w": "phone.",
+  "line": 2,
+  "brk": true,
+  "t": 3.44,
+  "end": 3.92
+ },
+ {
+  "w": "And",
+  "line": 3,
+  "t": 4.04,
+  "end": 4.16
+ },
+ {
+  "w": "no",
+  "line": 3,
+  "key": true,
+  "t": 4.24,
+  "end": 4.32
+ },
+ {
+  "w": "money",
+  "line": 3,
+  "brk": true,
+  "t": 4.4,
+  "end": 4.64
+ },
+ {
+  "w": "has",
+  "line": 3,
+  "t": 4.72,
+  "end": 4.8
+ },
+ {
+  "w": "moved.",
+  "line": 3,
+  "brk": true,
+  "t": 4.88,
+  "end": 5.52
+ },
+ {
+  "w": "Not",
+  "line": 3,
+  "t": 5.6,
+  "end": 5.68
+ },
+ {
+  "w": "a",
+  "line": 3,
+  "t": 5.76,
+  "end": 5.84
+ },
+ {
+  "w": "cent.",
+  "line": 3,
+  "key": true,
+  "brk": true,
+  "t": 5.92,
+  "end": 6.72
+ },
+ {
+  "w": "Here's",
+  "line": 4,
+  "brk": true,
+  "t": 6.8,
+  "end": 6.96
+ },
+ {
+  "w": "what",
+  "line": 4,
+  "t": 7.08,
+  "end": 7.2
+ },
+ {
+  "w": "actually",
+  "line": 4,
+  "key": true,
+  "t": 7.28,
+  "end": 7.68
+ },
+ {
+  "w": "happened.",
+  "line": 4,
+  "brk": true,
+  "t": 7.72,
+  "end": 8.56
+ },
+ {
+  "w": "When",
+  "line": 5,
+  "t": 8.64,
+  "end": 8.72
+ },
+ {
+  "w": "you",
+  "line": 5,
+  "t": 8.8,
+  "end": 8.88
+ },
+ {
+  "w": "double-clicked,",
+  "line": 5,
+  "key": true,
+  "brk": true,
+  "t": 9,
+  "end": 9.76
+ },
+ {
+  "w": "your",
+  "line": 5,
+  "t": 9.84,
+  "end": 10
+ },
+ {
+  "w": "phone",
+  "line": 5,
+  "brk": true,
+  "t": 10.12,
+  "end": 10.24
+ },
+ {
+  "w": "scanned",
+  "line": 5,
+  "t": 10.32,
+  "end": 10.64
+ },
+ {
+  "w": "your",
+  "line": 5,
+  "t": 10.72,
+  "end": 10.8
+ },
+ {
+  "w": "face",
+  "line": 5,
+  "brk": true,
+  "t": 10.92,
+  "end": 11.04
+ },
+ {
+  "w": "with",
+  "line": 5,
+  "t": 11.12,
+  "end": 11.28
+ },
+ {
+  "w": "over",
+  "line": 5,
+  "brk": true,
+  "t": 11.48,
+  "end": 11.68
+ },
+ {
+  "w": "thirty",
+  "line": 5,
+  "key": true,
+  "t": 11.72,
+  "end": 11.92
+ },
+ {
+  "w": "thousand",
+  "line": 5,
+  "brk": true,
+  "t": 12.16,
+  "end": 12.56
+ },
+ {
+  "w": "invisible",
+  "line": 5,
+  "t": 12.64,
+  "end": 13.12
+ },
+ {
+  "w": "dots.",
+  "line": 5,
+  "brk": true,
+  "t": 13.2,
+  "end": 14.08
+ },
+ {
+  "w": "That",
+  "line": 6,
+  "t": 14.2,
+  "end": 14.32
+ },
+ {
+  "w": "unlocked",
+  "line": 6,
+  "brk": true,
+  "t": 14.4,
+  "end": 14.72
+ },
+ {
+  "w": "a",
+  "line": 6,
+  "t": 14.8,
+  "end": 14.88
+ },
+ {
+  "w": "tiny",
+  "line": 6,
+  "t": 14.96,
+  "end": 15.28
+ },
+ {
+  "w": "vault",
+  "line": 6,
+  "key": true,
+  "brk": true,
+  "t": 15.36,
+  "end": 15.68
+ },
+ {
+  "w": "inside",
+  "line": 6,
+  "t": 15.88,
+  "end": 16.08
+ },
+ {
+  "w": "your",
+  "line": 6,
+  "t": 16.16,
+  "end": 16.24
+ },
+ {
+  "w": "phone.",
+  "line": 6,
+  "brk": true,
+  "t": 16.4,
+  "end": 16.96
+ },
+ {
+  "w": "A",
+  "line": 6,
+  "t": 17.04,
+  "end": 17.12
+ },
+ {
+  "w": "chip",
+  "line": 6,
+  "brk": true,
+  "t": 17.2,
+  "end": 17.6
+ },
+ {
+  "w": "built",
+  "line": 6,
+  "brk": true,
+  "t": 17.68,
+  "end": 17.84
+ },
+ {
+  "w": "to",
+  "line": 6,
+  "t": 17.92,
+  "end": 18
+ },
+ {
+  "w": "keep",
+  "line": 6,
+  "t": 18.08,
+  "end": 18.16
+ },
+ {
+  "w": "secrets.",
+  "line": 6,
+  "key": true,
+  "brk": true,
+  "t": 18.32,
+  "end": 19.28
+ },
+ {
+  "w": "Inside",
+  "line": 7,
+  "brk": true,
+  "t": 19.56,
+  "end": 19.84
+ },
+ {
+  "w": "is",
+  "line": 7,
+  "t": 19.96,
+  "end": 20.08
+ },
+ {
+  "w": "not",
+  "line": 7,
+  "key": true,
+  "brk": true,
+  "t": 20.16,
+  "end": 20.32
+ },
+ {
+  "w": "your",
+  "line": 7,
+  "t": 20.4,
+  "end": 20.48
+ },
+ {
+  "w": "card",
+  "line": 7,
+  "t": 20.56,
+  "end": 20.72
+ },
+ {
+  "w": "number.",
+  "line": 7,
+  "brk": true,
+  "t": 20.8,
+  "end": 21.36
+ },
+ {
+  "w": "It's",
+  "line": 7,
+  "t": 21.4,
+  "end": 21.52
+ },
+ {
+  "w": "a",
+  "line": 7,
+  "t": 21.56,
+  "end": 21.6
+ },
+ {
+  "w": "stand-in,",
+  "line": 7,
+  "key": true,
+  "brk": true,
+  "t": 21.76,
+  "end": 22.32
+ },
+ {
+  "w": "made",
+  "line": 7,
+  "t": 22.44,
+  "end": 22.56
+ },
+ {
+  "w": "for",
+  "line": 7,
+  "brk": true,
+  "t": 22.68,
+  "end": 22.8
+ },
+ {
+  "w": "this",
+  "line": 7,
+  "t": 22.88,
+  "end": 22.96
+ },
+ {
+  "w": "phone",
+  "line": 7,
+  "t": 23.04,
+  "end": 23.28
+ },
+ {
+  "w": "only.",
+  "line": 7,
+  "key": true,
+  "brk": true,
+  "t": 23.44,
+  "end": 24.16
+ },
+ {
+  "w": "Then",
+  "line": 8,
+  "brk": true,
+  "t": 24.32,
+  "end": 24.48
+ },
+ {
+  "w": "the",
+  "line": 8,
+  "t": 24.72,
+  "end": 24.76
+ },
+ {
+  "w": "reader",
+  "line": 8,
+  "key": true,
+  "brk": true,
+  "t": 24.8,
+  "end": 25.04
+ },
+ {
+  "w": "makes",
+  "line": 8,
+  "t": 25.12,
+  "end": 25.28
+ },
+ {
+  "w": "a",
+  "line": 8,
+  "t": 25.36,
+  "end": 25.4
+ },
+ {
+  "w": "magnetic",
+  "line": 8,
+  "t": 25.44,
+  "end": 25.84
+ },
+ {
+  "w": "field,",
+  "line": 8,
+  "brk": true,
+  "t": 25.92,
+  "end": 26.48
+ },
+ {
+  "w": "flipping",
+  "line": 8,
+  "brk": true,
+  "t": 26.52,
+  "end": 26.88
+ },
+ {
+  "w": "thirteen",
+  "line": 8,
+  "key": true,
+  "t": 26.96,
+  "end": 27.36
+ },
+ {
+  "w": "million",
+  "line": 8,
+  "t": 27.6,
+  "end": 27.92
+ },
+ {
+  "w": "times",
+  "line": 8,
+  "brk": true,
+  "t": 28,
+  "end": 28.24
+ },
+ {
+  "w": "a",
+  "line": 8,
+  "t": 28.32,
+  "end": 28.4
+ },
+ {
+  "w": "second.",
+  "line": 8,
+  "brk": true,
+  "t": 28.48,
+  "end": 29.2
+ },
+ {
+  "w": "A",
+  "line": 9,
+  "t": 29.28,
+  "end": 29.36
+ },
+ {
+  "w": "coil",
+  "line": 9,
+  "brk": true,
+  "t": 29.44,
+  "end": 29.68
+ },
+ {
+  "w": "in",
+  "line": 9,
+  "t": 29.76,
+  "end": 29.8
+ },
+ {
+  "w": "your",
+  "line": 9,
+  "t": 29.84,
+  "end": 30
+ },
+ {
+  "w": "phone",
+  "line": 9,
+  "brk": true,
+  "t": 30.16,
+  "end": 30.32
+ },
+ {
+  "w": "feels",
+  "line": 9,
+  "key": true,
+  "t": 30.4,
+  "end": 30.64
+ },
+ {
+  "w": "it.",
+  "line": 9,
+  "brk": true,
+  "t": 30.72,
+  "end": 31.12
+ },
+ {
+  "w": "That's",
+  "line": 9,
+  "t": 31.2,
+  "end": 31.36
+ },
+ {
+  "w": "why",
+  "line": 9,
+  "brk": true,
+  "t": 31.44,
+  "end": 31.52
+ },
+ {
+  "w": "you",
+  "line": 9,
+  "t": 31.56,
+  "end": 31.6
+ },
+ {
+  "w": "have",
+  "line": 9,
+  "t": 31.68,
+  "end": 31.76
+ },
+ {
+  "w": "to",
+  "line": 9,
+  "t": 31.84,
+  "end": 31.88
+ },
+ {
+  "w": "be",
+  "line": 9,
+  "brk": true,
+  "t": 31.92,
+  "end": 32.08
+ },
+ {
+  "w": "inches",
+  "line": 9,
+  "key": true,
+  "t": 32.16,
+  "end": 32.4
+ },
+ {
+  "w": "away.",
+  "line": 9,
+  "brk": true,
+  "t": 32.48,
+  "end": 33.28
+ },
+ {
+  "w": "Through",
+  "line": 10,
+  "t": 33.4,
+  "end": 33.52
+ },
+ {
+  "w": "that",
+  "line": 10,
+  "t": 33.64,
+  "end": 33.76
+ },
+ {
+  "w": "field,",
+  "line": 10,
+  "brk": true,
+  "t": 33.92,
+  "end": 34.24
+ },
+ {
+  "w": "your",
+  "line": 10,
+  "t": 34.32,
+  "end": 34.4
+ },
+ {
+  "w": "phone",
+  "line": 10,
+  "brk": true,
+  "t": 34.48,
+  "end": 34.72
+ },
+ {
+  "w": "sends",
+  "line": 10,
+  "t": 34.76,
+  "end": 35.04
+ },
+ {
+  "w": "two",
+  "line": 10,
+  "key": true,
+  "t": 35.12,
+  "end": 35.28
+ },
+ {
+  "w": "things.",
+  "line": 10,
+  "brk": true,
+  "t": 35.36,
+  "end": 36.08
+ },
+ {
+  "w": "The",
+  "line": 11,
+  "t": 36.12,
+  "end": 36.16
+ },
+ {
+  "w": "stand-in",
+  "line": 11,
+  "t": 36.24,
+  "end": 36.64
+ },
+ {
+  "w": "number,",
+  "line": 11,
+  "brk": true,
+  "t": 36.72,
+  "end": 37.28
+ },
+ {
+  "w": "and",
+  "line": 11,
+  "t": 37.32,
+  "end": 37.36
+ },
+ {
+  "w": "a",
+  "line": 11,
+  "t": 37.44,
+  "end": 37.52
+ },
+ {
+  "w": "code",
+  "line": 11,
+  "key": true,
+  "brk": true,
+  "t": 37.6,
+  "end": 37.84
+ },
+ {
+  "w": "that",
+  "line": 11,
+  "t": 37.92,
+  "end": 38
+ },
+ {
+  "w": "works",
+  "line": 11,
+  "brk": true,
+  "t": 38.08,
+  "end": 38.32
+ },
+ {
+  "w": "exactly",
+  "line": 11,
+  "t": 38.4,
+  "end": 38.96
+ },
+ {
+  "w": "once.",
+  "line": 11,
+  "key": true,
+  "brk": true,
+  "t": 39.12,
+  "end": 39.68
+ },
+ {
+  "w": "Steal",
+  "line": 12,
+  "t": 39.92,
+  "end": 40.12
+ },
+ {
+  "w": "them",
+  "line": 12,
+  "t": 40.16,
+  "end": 40.32
+ },
+ {
+  "w": "both,",
+  "line": 12,
+  "key": true,
+  "brk": true,
+  "t": 40.48,
+  "end": 40.88
+ },
+ {
+  "w": "and",
+  "line": 12,
+  "t": 40.92,
+  "end": 40.96
+ },
+ {
+  "w": "you've",
+  "line": 12,
+  "t": 41.04,
+  "end": 41.12
+ },
+ {
+  "w": "got",
+  "line": 12,
+  "brk": true,
+  "t": 41.2,
+  "end": 41.36
+ },
+ {
+  "w": "nothing.",
+  "line": 12,
+  "key": true,
+  "brk": true,
+  "t": 41.44,
+  "end": 42
+ },
+ {
+  "w": "The",
+  "line": 13,
+  "t": 42.24,
+  "end": 42.32
+ },
+ {
+  "w": "reader",
+  "line": 13,
+  "brk": true,
+  "t": 42.48,
+  "end": 42.64
+ },
+ {
+  "w": "passes",
+  "line": 13,
+  "t": 42.84,
+  "end": 43.04
+ },
+ {
+  "w": "them",
+  "line": 13,
+  "brk": true,
+  "t": 43.12,
+  "end": 43.2
+ },
+ {
+  "w": "to",
+  "line": 13,
+  "t": 43.24,
+  "end": 43.28
+ },
+ {
+  "w": "the",
+  "line": 13,
+  "t": 43.36,
+  "end": 43.4
+ },
+ {
+  "w": "store's",
+  "line": 13,
+  "t": 43.44,
+  "end": 43.76
+ },
+ {
+  "w": "bank,",
+  "line": 13,
+  "key": true,
+  "brk": true,
+  "t": 43.84,
+  "end": 44.4
+ },
+ {
+  "w": "then",
+  "line": 13,
+  "t": 44.48,
+  "end": 44.56
+ },
+ {
+  "w": "the",
+  "line": 13,
+  "t": 44.64,
+  "end": 44.68
+ },
+ {
+  "w": "card",
+  "line": 13,
+  "t": 44.72,
+  "end": 44.96
+ },
+ {
+  "w": "network,",
+  "line": 13,
+  "key": true,
+  "brk": true,
+  "t": 45.04,
+  "end": 45.68
+ },
+ {
+  "w": "then",
+  "line": 13,
+  "t": 45.76,
+  "end": 45.92
+ },
+ {
+  "w": "your",
+  "line": 13,
+  "key": true,
+  "t": 46,
+  "end": 46.16
+ },
+ {
+  "w": "bank.",
+  "line": 13,
+  "brk": true,
+  "t": 46.24,
+  "end": 46.56
+ },
+ {
+  "w": "Only",
+  "line": 14,
+  "t": 46.96,
+  "end": 47.28
+ },
+ {
+  "w": "there,",
+  "line": 14,
+  "key": true,
+  "brk": true,
+  "t": 47.44,
+  "end": 47.84
+ },
+ {
+  "w": "deep",
+  "line": 14,
+  "t": 47.96,
+  "end": 48.08
+ },
+ {
+  "w": "inside",
+  "line": 14,
+  "brk": true,
+  "t": 48.16,
+  "end": 48.56
+ },
+ {
+  "w": "the",
+  "line": 14,
+  "t": 48.6,
+  "end": 48.64
+ },
+ {
+  "w": "banking",
+  "line": 14,
+  "t": 48.72,
+  "end": 49.04
+ },
+ {
+  "w": "system,",
+  "line": 14,
+  "brk": true,
+  "t": 49.12,
+  "end": 49.68
+ },
+ {
+  "w": "is",
+  "line": 14,
+  "t": 49.76,
+  "end": 49.84
+ },
+ {
+  "w": "the",
+  "line": 14,
+  "t": 49.92,
+  "end": 50
+ },
+ {
+  "w": "stand-in",
+  "line": 14,
+  "brk": true,
+  "t": 50.08,
+  "end": 50.56
+ },
+ {
+  "w": "matched",
+  "line": 14,
+  "brk": true,
+  "t": 50.64,
+  "end": 50.96
+ },
+ {
+  "w": "to",
+  "line": 14,
+  "t": 51,
+  "end": 51.04
+ },
+ {
+  "w": "your",
+  "line": 14,
+  "t": 51.12,
+  "end": 51.2
+ },
+ {
+  "w": "real",
+  "line": 14,
+  "key": true,
+  "t": 51.36,
+  "end": 51.52
+ },
+ {
+  "w": "card.",
+  "line": 14,
+  "brk": true,
+  "t": 51.6,
+  "end": 52
+ },
+ {
+  "w": "Your",
+  "line": 15,
+  "t": 52.32,
+  "end": 52.48
+ },
+ {
+  "w": "bank",
+  "line": 15,
+  "brk": true,
+  "t": 52.6,
+  "end": 52.72
+ },
+ {
+  "w": "checks",
+  "line": 15,
+  "t": 52.8,
+  "end": 52.96
+ },
+ {
+  "w": "the",
+  "line": 15,
+  "t": 53.04,
+  "end": 53.12
+ },
+ {
+  "w": "code,",
+  "line": 15,
+  "key": true,
+  "brk": true,
+  "t": 53.28,
+  "end": 53.68
+ },
+ {
+  "w": "checks",
+  "line": 15,
+  "t": 53.76,
+  "end": 53.92
+ },
+ {
+  "w": "your",
+  "line": 15,
+  "t": 54,
+  "end": 54.08
+ },
+ {
+  "w": "balance,",
+  "line": 15,
+  "key": true,
+  "brk": true,
+  "t": 54.32,
+  "end": 54.72
+ },
+ {
+  "w": "and",
+  "line": 15,
+  "t": 54.8,
+  "end": 54.88
+ },
+ {
+  "w": "says",
+  "line": 15,
+  "brk": true,
+  "t": 54.96,
+  "end": 55.12
+ },
+ {
+  "w": "yes.",
+  "line": 15,
+  "key": true,
+  "brk": true,
+  "t": 55.2,
+  "end": 55.72
+ },
+ {
+  "w": "The",
+  "line": 16,
+  "t": 55.92,
+  "end": 56
+ },
+ {
+  "w": "answer",
+  "line": 16,
+  "brk": true,
+  "t": 56.08,
+  "end": 56.4
+ },
+ {
+  "w": "races",
+  "line": 16,
+  "t": 56.56,
+  "end": 56.88
+ },
+ {
+  "w": "back",
+  "line": 16,
+  "brk": true,
+  "t": 56.96,
+  "end": 57.12
+ },
+ {
+  "w": "the",
+  "line": 16,
+  "t": 57.2,
+  "end": 57.28
+ },
+ {
+  "w": "same",
+  "line": 16,
+  "t": 57.36,
+  "end": 57.6
+ },
+ {
+  "w": "way,",
+  "line": 16,
+  "brk": true,
+  "t": 57.68,
+  "end": 58.08
+ },
+ {
+  "w": "and",
+  "line": 16,
+  "t": 58.12,
+  "end": 58.16
+ },
+ {
+  "w": "the",
+  "line": 16,
+  "t": 58.24,
+  "end": 58.28
+ },
+ {
+  "w": "reader",
+  "line": 16,
+  "brk": true,
+  "t": 58.32,
+  "end": 58.56
+ },
+ {
+  "w": "beeps.",
+  "line": 16,
+  "key": true,
+  "brk": true,
+  "t": 58.64,
+  "end": 59.28
+ },
+ {
+  "w": "But",
+  "line": 17,
+  "t": 59.52,
+  "end": 59.6
+ },
+ {
+  "w": "here's",
+  "line": 17,
+  "brk": true,
+  "t": 59.68,
+  "end": 59.84
+ },
+ {
+  "w": "the",
+  "line": 17,
+  "t": 59.92,
+  "end": 60
+ },
+ {
+  "w": "weird",
+  "line": 17,
+  "key": true,
+  "t": 60.08,
+  "end": 60.24
+ },
+ {
+  "w": "part.",
+  "line": 17,
+  "brk": true,
+  "t": 60.32,
+  "end": 60.84
+ },
+ {
+  "w": "The",
+  "line": 17,
+  "t": 61.04,
+  "end": 61.12
+ },
+ {
+  "w": "store",
+  "line": 17,
+  "brk": true,
+  "t": 61.2,
+  "end": 61.52
+ },
+ {
+  "w": "hasn't",
+  "line": 17,
+  "t": 61.68,
+  "end": 61.92
+ },
+ {
+  "w": "been",
+  "line": 17,
+  "t": 62,
+  "end": 62.08
+ },
+ {
+  "w": "paid.",
+  "line": 17,
+  "key": true,
+  "brk": true,
+  "t": 62.16,
+  "end": 62.88
+ },
+ {
+  "w": "Your",
+  "line": 18,
+  "t": 62.96,
+  "end": 63.04
+ },
+ {
+  "w": "bank",
+  "line": 18,
+  "brk": true,
+  "t": 63.12,
+  "end": 63.36
+ },
+ {
+  "w": "just",
+  "line": 18,
+  "t": 63.44,
+  "end": 63.52
+ },
+ {
+  "w": "put",
+  "line": 18,
+  "brk": true,
+  "t": 63.6,
+  "end": 63.68
+ },
+ {
+  "w": "a",
+  "line": 18,
+  "t": 63.72,
+  "end": 63.76
+ },
+ {
+  "w": "hold",
+  "line": 18,
+  "key": true,
+  "brk": true,
+  "t": 63.84,
+  "end": 64.08
+ },
+ {
+  "w": "on",
+  "line": 18,
+  "t": 64.16,
+  "end": 64.24
+ },
+ {
+  "w": "the",
+  "line": 18,
+  "t": 64.28,
+  "end": 64.32
+ },
+ {
+  "w": "money.",
+  "line": 18,
+  "brk": true,
+  "t": 64.4,
+  "end": 65.04
+ },
+ {
+  "w": "The",
+  "line": 19,
+  "t": 65.08,
+  "end": 65.12
+ },
+ {
+  "w": "real",
+  "line": 19,
+  "t": 65.28,
+  "end": 65.44
+ },
+ {
+  "w": "money",
+  "line": 19,
+  "brk": true,
+  "t": 65.52,
+  "end": 65.76
+ },
+ {
+  "w": "moves",
+  "line": 19,
+  "t": 65.84,
+  "end": 66
+ },
+ {
+  "w": "later.",
+  "line": 19,
+  "key": true,
+  "brk": true,
+  "t": 66.08,
+  "end": 66.72
+ },
+ {
+  "w": "It",
+  "line": 19,
+  "t": 66.76,
+  "end": 66.8
+ },
+ {
+  "w": "can",
+  "line": 19,
+  "t": 66.88,
+  "end": 66.96
+ },
+ {
+  "w": "take",
+  "line": 19,
+  "brk": true,
+  "t": 67.04,
+  "end": 67.12
+ },
+ {
+  "w": "up",
+  "line": 19,
+  "t": 67.16,
+  "end": 67.2
+ },
+ {
+  "w": "to",
+  "line": 19,
+  "t": 67.28,
+  "end": 67.36
+ },
+ {
+  "w": "three",
+  "line": 19,
+  "key": true,
+  "t": 67.44,
+  "end": 67.6
+ },
+ {
+  "w": "days.",
+  "line": 19,
+  "brk": true,
+  "t": 67.68,
+  "end": 68.48
+ },
+ {
+  "w": "So",
+  "line": 20,
+  "t": 68.52,
+  "end": 68.56
+ },
+ {
+  "w": "the",
+  "line": 20,
+  "t": 68.64,
+  "end": 68.72
+ },
+ {
+  "w": "cashier",
+  "line": 20,
+  "brk": true,
+  "t": 68.88,
+  "end": 69.28
+ },
+ {
+  "w": "never",
+  "line": 20,
+  "t": 69.36,
+  "end": 69.68
+ },
+ {
+  "w": "saw",
+  "line": 20,
+  "key": true,
+  "brk": true,
+  "t": 69.72,
+  "end": 69.92
+ },
+ {
+  "w": "your",
+  "line": 20,
+  "t": 70,
+  "end": 70.08
+ },
+ {
+  "w": "card",
+  "line": 20,
+  "t": 70.2,
+  "end": 70.32
+ },
+ {
+  "w": "number.",
+  "line": 20,
+  "brk": true,
+  "t": 70.48,
+  "end": 70.96
+ },
+ {
+  "w": "The",
+  "line": 20,
+  "t": 71,
+  "end": 71.04
+ },
+ {
+  "w": "store",
+  "line": 20,
+  "brk": true,
+  "t": 71.12,
+  "end": 71.44
+ },
+ {
+  "w": "never",
+  "line": 20,
+  "t": 71.56,
+  "end": 71.68
+ },
+ {
+  "w": "had",
+  "line": 20,
+  "key": true,
+  "t": 71.76,
+  "end": 71.92
+ },
+ {
+  "w": "it.",
+  "line": 20,
+  "brk": true,
+  "t": 72.16,
+  "end": 72.453
+ },
+ {
+  "w": "And",
+  "line": 21,
+  "t": 72.507,
+  "end": 72.56
+ },
+ {
+  "w": "that",
+  "line": 21,
+  "t": 72.68,
+  "end": 72.8
+ },
+ {
+  "w": "beep",
+  "line": 21,
+  "brk": true,
+  "t": 72.84,
+  "end": 73.28
+ },
+ {
+  "w": "was",
+  "line": 21,
+  "t": 73.36,
+  "end": 73.52
+ },
+ {
+  "w": "just",
+  "line": 21,
+  "brk": true,
+  "t": 73.6,
+  "end": 73.68
+ },
+ {
+  "w": "a",
+  "line": 21,
+  "t": 73.76,
+  "end": 73.8
+ },
+ {
+  "w": "promise.",
+  "line": 21,
+  "key": true,
+  "brk": true,
+  "t": 73.84,
+  "end": 74.8
+ },
+ {
+  "w": "Send",
+  "line": 22,
+  "t": 74.88,
+  "end": 75.04
+ },
+ {
+  "w": "this",
+  "line": 22,
+  "brk": true,
+  "t": 75.12,
+  "end": 75.2
+ },
+ {
+  "w": "to",
+  "line": 22,
+  "t": 75.28,
+  "end": 75.36
+ },
+ {
+  "w": "someone",
+  "line": 22,
+  "brk": true,
+  "t": 75.44,
+  "end": 75.68
+ },
+ {
+  "w": "who",
+  "line": 22,
+  "t": 75.76,
+  "end": 75.92
+ },
+ {
+  "w": "still",
+  "line": 22,
+  "t": 76,
+  "end": 76.16
+ },
+ {
+  "w": "swipes.",
+  "line": 22,
+  "key": true,
+  "brk": true,
+  "t": 76.24,
+  "end": 76.96
+ }
+]

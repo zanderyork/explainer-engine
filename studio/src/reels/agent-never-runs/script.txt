@@ -1,0 +1,23 @@
+Your AI agent / has never *run* / a single *command.*
+Not *one.*
+And it still / fixed your *bug,* / ran your *tests,* / and pushed / the *code.*
+So who / did all *that?*
+Because the *model* / can only do / *one* thing: / write *text.*
+Say you ask it / to fix / a failing *test.*
+The app / you're typing in / is called / the *harness.*
+It sends the model / your *message,* / plus a list / of *tools* / it's allowed / to ask for.
+The model / never touches / your *files.*
+It writes / a small *note:* / please run / *npm* test.
+Then it *stops,* / and *waits.*
+The harness / reads the note, / runs the command / on *your* machine, / and pastes / the *output* back.
+The model / reads it, / and writes / the *next* note.
+Read this *file.* / Edit that *line.* / Run the tests *again.*
+One fix / can take / *dozens* / of round trips.
+That's also why / it asks / for *permission.*
+The harness / holds the *keys,* / so the harness *decides* / what actually runs.
+It's why / the same *model* / feels *smart* / in one app, / and *clumsy* / in another.
+Different harness, / different *tools.*
+And it can't do / *anything* / you didn't hand it / a tool for.
+So your agent / isn't *one* thing.
+It's a *writer* / that never / leaves the room, / and a *runner* / that carries out / the notes.
+Send this / to someone / who thinks / the AI / is typing / in their *terminal.*

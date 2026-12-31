@@ -1,0 +1,14 @@
+node_modules/
+out/
+.DS_Store
+.env*
+*.key
+__pycache__/
+*.pyc
+
+# Local only: notes on reference reels, Drive account and folder ids
+private/
+
+# Finished videos live in Google Drive, and rendered Blender clips are rebuilt from blender/<reel>/*.py
+renders/*.mp4
+studio/public/*/shots/

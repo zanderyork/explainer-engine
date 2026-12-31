@@ -1,0 +1,182 @@
+[
+ {
+  "w": "Your",
+  "line": 1,
+  "t": 0.15,
+  "end": 0.462
+ },
+ {
+  "w": "AI",
+  "line": 1,
+  "t": 0.475,
+  "end": 0.692
+ },
+ {
+  "w": "agent",
+  "line": 1,
+  "brk": true,
+  "t": 0.701,
+  "end": 1.06
+ },
+ {
+  "w": "has",
+  "line": 1,
+  "t": 1.075,
+  "end": 1.34
+ },
+ {
+  "w": "never",
+  "line": 1,
+  "t": 1.351,
+  "end": 1.71
+ },
+ {
+  "w": "run",
+  "line": 1,
+  "key": true,
+  "brk": true,
+  "t": 1.725,
+  "end": 1.99
+ },
+ {
+  "w": "a",
+  "line": 1,
+  "t": 2.001,
+  "end": 2.17
+ },
+ {
+  "w": "single",
+  "line": 1,
+  "t": 2.177,
+  "end": 2.584
+ },
+ {
+  "w": "command.",
+  "line": 1,
+  "key": true,
+  "brk": true,
+  "t": 2.601,
+  "end": 3.056
+ },
+ {
+  "w": "So",
+  "line": 2,
+  "t": 3.275,
+  "end": 3.497
+ },
+ {
+  "w": "who",
+  "line": 2,
+  "t": 3.506,
+  "end": 3.777
+ },
+ {
+  "w": "did?",
+  "line": 2,
+  "key": true,
+  "brk": true,
+  "t": 3.788,
+  "end": 4.059
+ },
+ {
+  "w": "The",
+  "line": 3,
+  "t": 4.27,
+  "end": 4.533
+ },
+ {
+  "w": "model",
+  "line": 3,
+  "key": true,
+  "brk": true,
+  "t": 4.544,
+  "end": 4.902
+ },
+ {
+  "w": "only",
+  "line": 3,
+  "t": 4.917,
+  "end": 5.228
+ },
+ {
+  "w": "writes",
+  "line": 3,
+  "brk": true,
+  "t": 5.241,
+  "end": 5.646
+ },
+ {
+  "w": "a",
+  "line": 3,
+  "t": 5.663,
+  "end": 5.831
+ },
+ {
+  "w": "request.",
+  "line": 3,
+  "key": true,
+  "brk": true,
+  "t": 5.838,
+  "end": 6.291
+ },
+ {
+  "w": "Your",
+  "line": 4,
+  "t": 6.51,
+  "end": 6.819
+ },
+ {
+  "w": "harness",
+  "line": 4,
+  "key": true,
+  "brk": true,
+  "t": 6.832,
+  "end": 7.283
+ },
+ {
+  "w": "runs",
+  "line": 4,
+  "t": 7.302,
+  "end": 7.612
+ },
+ {
+  "w": "it,",
+  "line": 4,
+  "brk": true,
+  "t": 7.625,
+  "end": 7.891
+ },
+ {
+  "w": "and",
+  "line": 4,
+  "t": 7.98,
+  "end": 8.242
+ },
+ {
+  "w": "pastes",
+  "line": 4,
+  "brk": true,
+  "t": 8.253,
+  "end": 8.657
+ },
+ {
+  "w": "the",
+  "line": 4,
+  "t": 8.674,
+  "end": 8.936
+ },
+ {
+  "w": "result",
+  "line": 4,
+  "key": true,
+  "t": 8.947,
+  "end": 9.351
+ },
+ {
+  "w": "back.",
+  "line": 4,
+  "brk": true,
+  "t": 9.368,
+  "end": 9.677
+ }
+]
