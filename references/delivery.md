@@ -69,6 +69,8 @@ Browser tools cannot use the system file picker, and their upload call is capped
    Drive uses each captured input once. For another batch, clear `window.__ee.driveInput` and click New, File upload again.
 7. Wait for "uploads complete", check the list, close the tab.
 
+To replace a video already in Drive (a re-render), send the new file with the same name into the same folder. Drive asks what to do: choose "Replace existing file". The old one stays in the file's version history.
+
 A simulated drag-and-drop onto the file list does not work; Drive ignores it.
 
 ## Posting from the phone
