@@ -74,7 +74,10 @@ Never: stock footage, generic icons, clip art, bullet lists, a title slide, a pr
 
 ## Motion
 
-- Something changes every 1.5 to 3 seconds: a cut, a push-in, a label, a number, a host pose.
+- Snappy is the rule (Zander, 31 Dec 2026, after the `ask-ai` reel averaged one shot every 6 seconds: "much more snappy... some sort of new visual or change or like intense sound effect or transition... every other couple of words or like every sentence. It's just a little too slow"). A hard event lands on every caption phrase, so about every 1 to 1.5 seconds: a cut to a new shot or angle, a punch-in, a new object arriving, a flash or whip between shots, a number slamming in.
+- What does not count as an event: slow camera drift, a label fading in, a host pose, something continuing to flow. Those are the floor under the events, not the events.
+- No take runs longer than 3 seconds without a cut or a punch-in, and every sentence opens on a new picture. For a 100 second reel that is 40 or more shots or angles, not 15 to 20. One Blender scene can give several: render it from two or three cameras, or cut in by scaling the clip, instead of one long move.
+- More cuts, never cheaper shots. Each one still has to be premium.
 - The camera never rests. Slow push (scale 1.00 to 1.06 across a scene) at minimum.
 - Scale shift is the signature move: macro object, zoom through its surface to the cross-section, pull out to the grid, pull out to the device in a hand. Use at least three scale levels per reel.
 - Entrances: spring, about 8 frames, slight overshoot. Exits: 4 frame fade or a hard cut. No wipes, no spins, no bounces that last.
@@ -104,7 +107,7 @@ A flat cartoon of Zander, waist-up, bold outline: slim build, gray hoodie with t
 ## Sound
 
 - Voice: one clear, slightly fast voice, the same in every reel. No music bed under the mechanism section, or very low.
-- Small sound on each scene change (tick, whoosh, pop) at low volume. One "impact" on the hook number.
+- Every event has its own sound, and it is meant to be felt: a hit or thud on a cut, a whoosh on a whip or punch-in, a riser into a reveal, a tick run under a counter. Sentence-opening cuts get the strongest hits. Keep them under the voice, but no silent cuts.
 
 ## Review checklist
 

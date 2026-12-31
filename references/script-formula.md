@@ -12,7 +12,7 @@
 | Thesis stated | by second 12 |
 | Host appears | second 5 to 9, never in the hook |
 
-Long is fine. The two biggest reels are 84 s and 79 s. Retention comes from a new visual every 2 seconds, not from being short.
+Long is fine. The two biggest reels are 84 s and 79 s. Retention comes from a new visual every couple of words, not from being short. Write for that: short sentences, one drawable thing per phrase, and no sentence that would leave the same picture on screen for more than 3 seconds.
 
 ## Hook types
 
