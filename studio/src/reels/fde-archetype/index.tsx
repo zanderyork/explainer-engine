@@ -29,6 +29,8 @@ const scene = (C: React.FC<SceneProps>, from: number, to: number): Scene => ({
 export const fdeArchetype: ReelDef = {
   id: 'fde-archetype',
   timing: T,
+  captionDrop: 110, // captions clear Instagram's top tabs
+  stageDrop: 110, // this reel was composed for the old caption position
   finish: true,
   scenes: [
     scene(Hook, 0, L(4)), // lines 1-3

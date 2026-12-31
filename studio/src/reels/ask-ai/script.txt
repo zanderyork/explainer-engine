@@ -1,0 +1,22 @@
+A.I. has never *read* / a single *word* / you typed.
+Deep down, / there are no *words.* / Just *electrons,* / flowing through *switches* / smaller than a *virus.*
+Let's follow / one *question* / all the way *down.*
+You hit *send.* / Your question lands / in a *data center,* / on a rack / of *GPUs.*
+First, / it's *chopped* / into pieces / called *tokens.* / And every piece / becomes a *number.*
+Each number / unlocks a *list* / of sixteen thousand more. / That list / is what the piece *means.*
+The model / is numbers too. / Over *four hundred billion* / of them.
+To answer, / it *multiplies* / your numbers / by its numbers. / Hundreds of billions / of times. / For *one* piece / of *one* word.
+So what / actually does / the *math?*
+This. / One chip. / *Eighty billion* / *transistors.*
+A transistor / is just a *switch.* / A tiny *voltage* / opens the gate, / and electrons *flow.*
+Flowing / is a *one.* / Blocked / is a *zero.*
+Every number / in the model / is a row / of ones and *zeros.*
+Wire a few dozen / switches together, / and they can *add.* / Wire up *thousands,* / and they *multiply.*
+A GPU / runs thousands / of those / at *once.* / That's why / A.I. *lives* on them.
+That's *all* / this chip does. / Trillions of times / a *second.* / And it burns / *seven hundred watts* / doing it.
+Out the other end / comes *one* thing. / A *score* / for every piece / it could say *next.*
+It picks *one.* / Sends it / to your screen. / Then runs / the whole thing *again.*
+That's why / the answer / *types out* / piece by piece. / It's being *made* / while you watch.
+And why / it can sound *sure* / and still be *wrong.* / It's not looking anything up. / It's *predicting.*
+So A.I. / never read / your question. / *Electrons* / flipped *switches,* / and words / came out.
+Follow / for the next one.

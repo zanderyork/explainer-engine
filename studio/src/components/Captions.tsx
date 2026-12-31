@@ -6,9 +6,9 @@ import { C, SANS, W, Z } from '../theme';
 
 /**
  * Word-by-word caption. The phrase builds as it is spoken; the word being spoken is bold white,
- * earlier words are dim; key words get a design-tool selection box.
+ * earlier words are dim; key words get a design-tool selection box. `drop` moves the strip down by that many pixels.
  */
-export const Captions: React.FC<{ t: number; phrases: Word[][]; light?: boolean }> = ({ t, phrases, light }) => {
+export const Captions: React.FC<{ t: number; phrases: Word[][]; light?: boolean; drop?: number }> = ({ t, phrases, light, drop = 0 }) => {
   let cur = phrases[0];
   for (const p of phrases) if (p[0].t <= t) cur = p;
   const shown = cur.filter((w) => w.t <= t);
@@ -21,7 +21,7 @@ export const Captions: React.FC<{ t: number; phrases: Word[][]; light?: boolean 
     <div
       style={{
         position: 'absolute',
-        top: Z.captionTop,
+        top: Z.captionTop + drop,
         left: 110,
         width: W - 220,
         height: Z.stageTop - Z.captionTop,

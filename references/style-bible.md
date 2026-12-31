@@ -6,24 +6,24 @@ Canvas 1080 x 1920, 30 fps. All values are in `studio/src/theme.ts`.
 
 ```
    0 ┌──────────────────────┐
-     │  (app chrome, empty) │
- 170 ├──────────────────────┤
-     │  CAPTION  1-2 lines  │   centred, baseline about y 250
- 330 ├──────────────────────┤
+     │  (app chrome: the    │   Instagram's Reels tabs and buttons cover
+     │   Reels tabs)        │   about the top 270 px. Keep it empty.
+ 280 ├──────────────────────┤
+     │  CAPTION  1-2 lines  │   centred, baseline about y 360
+ 440 ├──────────────────────┤
      │                      │
      │        STAGE         │   the visual. May bleed to all edges
      │                      │   in the hook and in hero shots.
 1300 ├──────────────────────┤
-     │   (nothing here)     │   no footnotes or small print
-1290 ├──────────────────────┤
      │        HOST          │   a bust about 640 px, head top near y 1430,
      │                      │   cropped by the bottom edge
 1920 └──────────────────────┘
 ```
 
+- Captions start at y 280, not higher. Zander posted a reel on 31 Dec 2026 with captions at y 170 to 330 and they clashed with the Reels and Friends tabs at the top of the feed. New reels set `captionDrop: 110` in their `index.tsx`; the first three reels were built with the caption at y 170 and the stage from y 330.
 - Nothing that must be read sits below y 1750 or in the right 130 px (the app's buttons). The host's lower body may run under the app's caption, as the source's does.
-- **Fill the frame.** The graphic spans roughly y 420 to 1380 at 88% or more of the width. Nothing meant to be read is under 28 px. A stage that is half empty is the most common fault (see `visual-techniques.md`).
-- In the hook there is no host. He enters between second 3 and 9 (as early as 3 to 5 s in the source's software reels). The stage runs from y 330 to the bottom until then.
+- **Fill the frame.** The graphic spans roughly y 470 to 1380 at 88% or more of the width. Nothing meant to be read is under 28 px. A stage that is half empty is the most common fault (see `visual-techniques.md`).
+- In the hook there is no host. He enters between second 3 and 9 (as early as 3 to 5 s in the source's software reels). The stage runs from y 440 to the bottom until then.
 - When the host is present the stage is a contained block in the middle, often with a soft fade at its top and bottom edge.
 
 ## Captions
@@ -44,6 +44,7 @@ The caption is the only text that is always on screen.
 
 - Background: #0B0B0E with a 60 px grid at 4% white and a soft vignette.
 - One energy colour per reel, used for whatever is active or flowing: amber #F5B437 by default. It marks field lines, highlighted keys, moving packets, the live part of a diagram.
+- A reel can be light instead of dark: set `light: true` on the reel. The backdrop is off-white paper #F4F3F0, text is ink #0B0B0E, and the energy colour needs to be strong enough to carry on white (the `ask-ai` reel uses orange #FF6A1A). Blender shots for a light reel fade to the paper colour at the top and bottom; `blender/ask-ai/ai_lib.py` has the studio, materials and compositor for it.
 - Blue #4C8DFF is the second colour, for the "other" signal and for the caption box.
 - Red #FF5A4F only for failure, refusal, attack.
 - Green #3DDC84 only for success or allowed.

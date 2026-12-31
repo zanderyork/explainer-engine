@@ -7,16 +7,22 @@ import { Host } from './Host';
 import { Background } from './Stage';
 
 /** Fine film grain that changes every frame, plus a soft vignette. Ties rendered 3D shots and overlays into one picture. */
-const Finish: React.FC<{ frame: number }> = ({ frame }) => (
+const Finish: React.FC<{ frame: number; light?: boolean }> = ({ frame, light }) => (
   <AbsoluteFill style={{ pointerEvents: 'none' }}>
-    <svg width={1080} height={1920} style={{ position: 'absolute', mixBlendMode: 'overlay', opacity: 0.16 }}>
+    <svg width={1080} height={1920} style={{ position: 'absolute', mixBlendMode: 'overlay', opacity: light ? 0.1 : 0.16 }}>
       <filter id="grain" x="0" y="0" width="100%" height="100%">
         <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves={2} seed={frame % 997} stitchTiles="stitch" />
         <feColorMatrix type="saturate" values="0" />
       </filter>
       <rect width={1080} height={1920} filter="url(#grain)" />
     </svg>
-    <AbsoluteFill style={{ background: 'radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 55%, rgba(0,0,0,0.38) 100%)' }} />
+    <AbsoluteFill
+      style={{
+        background: light
+          ? 'radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 60%, rgba(30,32,40,0.07) 100%)'
+          : 'radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 55%, rgba(0,0,0,0.38) 100%)',
+      }}
+    />
   </AbsoluteFill>
 );
 
@@ -29,22 +35,30 @@ export const ReelView: React.FC<{ id: string }> = ({ id }) => {
   const scene = def.scenes.find((s) => t >= s.from && t < s.to) ?? def.scenes[def.scenes.length - 1];
   const endFrame = Math.round(def.timing.total * FPS);
   const { voice, bed, sfx } = def.audio;
+  const light = def.light || scene.light;
+  const drop = def.captionDrop ?? 0;
 
   return (
     <AbsoluteFill>
-      <Background light={scene.light} />
-      {scene.render(t, scene.from, scene.to)}
+      <Background light={light} />
+      {def.stageDrop ? (
+        <AbsoluteFill style={{ transform: `translateY(${def.stageDrop}px)` }}>{scene.render(t, scene.from, scene.to)}</AbsoluteFill>
+      ) : (
+        scene.render(t, scene.from, scene.to)
+      )}
       <Host t={t} cues={def.hostCues} images={def.hostImages} />
       {def.finish ? (
         <AbsoluteFill
           style={{
             pointerEvents: 'none',
-            background: 'linear-gradient(180deg, rgba(11,11,14,0.92) 0px, rgba(11,11,14,0.86) 300px, rgba(11,11,14,0) 470px)',
+            background: light
+              ? `linear-gradient(180deg, rgba(244,243,240,0.94) 0px, rgba(244,243,240,0.88) ${300 + drop}px, rgba(244,243,240,0) ${470 + drop}px)`
+              : `linear-gradient(180deg, rgba(11,11,14,0.92) 0px, rgba(11,11,14,0.86) ${300 + drop}px, rgba(11,11,14,0) ${470 + drop}px)`,
           }}
         />
       ) : null}
-      <Captions t={t} phrases={def.timing.phrases} light={scene.light} />
-      {def.finish ? <Finish frame={frame} /> : null}
+      <Captions t={t} phrases={def.timing.phrases} light={light} drop={drop} />
+      {def.finish ? <Finish frame={frame} light={light} /> : null}
 
       {voice ? <Audio src={staticFile(voice)} /> : null}
       {bed ? (

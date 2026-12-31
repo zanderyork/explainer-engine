@@ -26,6 +26,8 @@ const scene = (C: React.FC<SceneProps>, from: number, to: number): Scene => ({
 export const tapToPay: ReelDef = {
   id: 'tap-to-pay',
   timing: T,
+  captionDrop: 110, // captions clear Instagram's top tabs
+  stageDrop: 110, // this reel was composed for the old caption position
   finish: true,
   scenes: [
     scene(Hook, 0, L(5)), // lines 1-4
